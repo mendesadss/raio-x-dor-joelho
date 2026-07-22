@@ -64,12 +64,27 @@
 <section><div class="wrap">
 <h2><span class="n">6.5</span>Blueprint da sua loja (a planta, nao a referencia)</h2>
 <p class="lead">Wireframe da SUA loja, com copy-exemplo em ingles (idioma do mercado).</p>
-<p class="lead" style="margin-top:8px">Mockups renderizados na identidade da marca (Kneviva) — o que o cliente veria:</p>
-<div class="grid g2" style="margin-bottom:18px">
-<div><div style="font-size:12px;color:var(--dim2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px">Mockup — Home</div>
-<iframe src="mockup-home.html" style="width:100%;height:520px;border:1px solid var(--line);border-radius:12px;background:#fff"></iframe></div>
-<div><div style="font-size:12px;color:var(--dim2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px">Mockup — PDP</div>
-<iframe src="mockup-pdp.html" style="width:100%;height:520px;border:1px solid var(--line);border-radius:12px;background:#fff"></iframe></div>
+<p class="lead" style="margin-top:8px">Mockups renderizados na identidade da marca (Kneviva) — em DESKTOP e no CELULAR (render nativo). E o que o cliente veria:</p>
+<style>
+.bpwrap{display:grid;grid-template-columns:1fr;gap:26px;margin:14px 0 8px}
+.bprow{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:820px){.bprow{grid-template-columns:1.55fr .95fr}}
+.bplbl{font-size:12px;color:var(--dim2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:7px;font-weight:700}
+.shot.desk{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.shot.desk iframe{width:100%;height:520px;border:0;display:block}
+.phone{width:320px;max-width:100%;margin:0;border:11px solid #171717;border-radius:34px;overflow:hidden;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.phone .shot{border-radius:0;overflow:hidden}
+.phone .shot iframe{width:100%;height:560px;border:0;display:block;background:#fff}
+</style>
+<div class="bpwrap">
+ <div class="bprow">
+  <div><div class="bplbl">Home · desktop</div><div class="shot desk"><iframe src="mockup-home.html" title="home desktop"></iframe></div></div>
+  <div><div class="bplbl">Home · celular</div><div class="phone"><div class="shot"><iframe src="mockup-home.html" title="home celular"></iframe></div></div></div>
+ </div>
+ <div class="bprow">
+  <div><div class="bplbl">PDP · desktop</div><div class="shot desk"><iframe src="mockup-pdp.html" title="pdp desktop"></iframe></div></div>
+  <div><div class="bplbl">PDP · celular</div><div class="phone"><div class="shot"><iframe src="mockup-pdp.html" title="pdp celular"></iframe></div></div></div>
+ </div>
 </div>
 <div class="grid g2">
 <div class="card"><h3 style="margin-top:0">Blueprint — HOME</h3>
