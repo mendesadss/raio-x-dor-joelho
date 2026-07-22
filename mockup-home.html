@@ -3,51 +3,126 @@
 <title>Kneviva — Home mockup</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,Segoe UI,Roboto,sans-serif}
-body{background:#F5F1EA;color:#2C3639}
-.top{background:#155E63;color:#F5F1EA;text-align:center;font-size:13px;padding:8px;letter-spacing:.03em}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 28px;background:#F5F1EA;border-bottom:1px solid #e3ddd2}
+body{background:#F5F1EA;color:#2C3639;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+.top{background:#155E63;color:#F5F1EA;text-align:center;font-size:13px;padding:9px 12px;letter-spacing:.02em}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:15px 28px;background:#F5F1EA;border-bottom:1px solid #e3ddd2;position:sticky;top:0;z-index:5}
 .logo{font-weight:800;font-size:22px;color:#155E63;letter-spacing:-.02em}
-.nav .cart{background:#E0A458;color:#2C3639;font-weight:700;padding:8px 16px;border-radius:8px;font-size:13px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:40px 28px;align-items:center;max-width:1000px;margin:0 auto}
-.hero .img{background:linear-gradient(135deg,#155E63,#0e4448);border-radius:16px;height:300px;display:flex;align-items:center;justify-content:center;color:#A3B18A;font-size:14px}
+.nav .cart{background:#E0A458;color:#2C3639;font-weight:700;padding:9px 16px;border-radius:8px;font-size:13px;white-space:nowrap}
+.wrap{max-width:1000px;margin:0 auto;padding:0 28px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:46px 28px;align-items:center;max-width:1000px;margin:0 auto}
+.hero .img{background:linear-gradient(135deg,#155E63,#0e4448);border-radius:16px;min-height:300px;display:flex;align-items:center;justify-content:center;color:#A3B18A;font-size:14px;text-align:center;padding:20px}
 .hero h1{font-size:34px;line-height:1.12;color:#2C3639;letter-spacing:-.02em;margin-bottom:14px}
 .hero h1 em{font-style:normal;color:#155E63}
-.hero p{font-size:16px;color:#5b6468;margin-bottom:22px}
-.cta{display:inline-block;background:#E0A458;color:#2C3639;font-weight:800;font-size:17px;padding:15px 30px;border-radius:10px;text-decoration:none;box-shadow:0 6px 18px rgba(224,164,88,.35)}
+.hero .lede{font-size:16px;color:#5b6468;margin-bottom:22px;line-height:1.5}
+.cta{display:inline-block;background:#E0A458;color:#2C3639;font-weight:800;font-size:17px;padding:15px 30px;border-radius:10px;text-decoration:none;box-shadow:0 6px 18px rgba(224,164,88,.35);text-align:center}
 .cta small{display:block;font-weight:600;font-size:12px;color:#7a5a2a;margin-top:2px}
+.hero .rat{margin-top:14px;font-size:13px;color:#5b6468}.hero .rat b{color:#E0A458}
 .proof{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;background:#155E63;color:#F5F1EA;padding:16px;font-size:13.5px;font-weight:600}
-.mech{max-width:900px;margin:36px auto;padding:0 28px;text-align:center}
-.mech h2{color:#155E63;font-size:24px;margin-bottom:8px}
-.mech p{color:#5b6468;font-size:15px;max-width:620px;margin:0 auto}
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px;margin:26px auto;padding:0 28px}
-.ba div{background:#fff;border:1px solid #e3ddd2;border-radius:12px;height:150px;display:flex;align-items:center;justify-content:center;color:#9aa0a2;font-size:13px}
-.ba div.after{border-color:#155E63}
-.rev{max-width:900px;margin:10px auto 40px;padding:0 28px}
-.rev .stars{color:#E0A458;font-size:18px;text-align:center;margin-bottom:6px}
-.rev .q{background:#fff;border:1px solid #e3ddd2;border-left:4px solid #D8A48F;border-radius:10px;padding:14px 18px;font-size:14px;color:#3a4245;margin-bottom:10px}
-.faq{background:#eae4d8;padding:26px;text-align:center;color:#5b6468;font-size:14px}
-.faq b{color:#155E63}
+.sec{padding:44px 0}
+.sec h2{color:#155E63;font-size:25px;margin-bottom:8px;text-align:center;letter-spacing:-.01em}
+.sec .sub{color:#5b6468;font-size:15px;max-width:620px;margin:0 auto 26px;text-align:center;line-height:1.5}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:#fff;border:1px solid #e3ddd2;border-radius:14px;padding:22px;text-align:center}
+.step .n{width:34px;height:34px;border-radius:50%;background:#155E63;color:#F5F1EA;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+.step b{display:block;color:#2C3639;font-size:16px;margin-bottom:5px}
+.step p{color:#5b6468;font-size:13.5px;line-height:1.45}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px;margin:0 auto}
+.ba div{background:#fff;border:1px solid #e3ddd2;border-radius:12px;min-height:170px;display:flex;align-items:center;justify-content:center;color:#9aa0a2;font-size:13px}
+.ba div.after{border:2px solid #155E63}
+.revs{background:#eae4d8}
+.rev .stars{color:#E0A458;font-size:18px;text-align:center;margin-bottom:14px}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.q{background:#fff;border:1px solid #e3ddd2;border-left:4px solid #D8A48F;border-radius:10px;padding:15px 17px;font-size:13.5px;color:#3a4245;line-height:1.5}
+.q .who{display:block;margin-top:9px;font-weight:700;color:#155E63;font-size:12.5px}
+.offer{background:#155E63;color:#F5F1EA;text-align:center;padding:40px 28px}
+.offer h2{color:#fff;font-size:26px;margin-bottom:8px}
+.offer p{color:#cfe3e2;font-size:15px;margin-bottom:20px}
+.offer .cta{font-size:18px}
+.guar{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap;padding:26px;font-size:14px;color:#5b6468}
+.guar b{color:#155E63}
+.faq{max-width:760px;margin:0 auto}
+.faq .item{background:#fff;border:1px solid #e3ddd2;border-radius:10px;padding:15px 18px;margin-bottom:10px}
+.faq .item b{color:#155E63;display:block;margin-bottom:4px;font-size:14.5px}
+.faq .item p{color:#5b6468;font-size:13.5px;line-height:1.5}
+footer{background:#2C3639;color:#b9beb8;text-align:center;padding:30px 28px;font-size:13px;line-height:1.8}
+footer .fl{color:#F5F1EA;font-weight:800;font-size:18px;margin-bottom:6px}
+footer a{color:#A3B18A;text-decoration:none;margin:0 8px}
+@media(max-width:640px){
+ .nav{padding:13px 18px}.wrap{padding:0 18px}
+ .hero{grid-template-columns:1fr;gap:20px;padding:28px 18px}
+ .hero .img{min-height:220px;order:-1}
+ .hero h1{font-size:27px}.cta{display:block;width:100%}
+ .proof{gap:12px 18px;font-size:12.5px;padding:14px 16px}
+ .sec{padding:32px 0}.sec h2{font-size:21px}
+ .steps{grid-template-columns:1fr;gap:12px}
+ .ba{grid-template-columns:1fr}.ba div{min-height:130px}
+ .rgrid{grid-template-columns:1fr}
+ .offer{padding:30px 18px}.offer h2{font-size:22px}
+}
 </style></head><body>
 <div class="top">FREE shipping this week · 60-day money-back guarantee</div>
-<div class="nav"><div class="logo">Kneviva</div><div class="cart">Buy 1 Get 1 Free →</div></div>
+<div class="nav"><div class="logo">Kneviva</div><a class="cart" href="#">Buy 1 Get 1 Free →</a></div>
+
 <div class="hero">
- <div class="img">[ knee sleeve — lifestyle 45+ ]</div>
+ <div class="img">[ knee sleeve — lifestyle photo, active 55-year-old ]</div>
  <div>
   <h1>The <em>Aching-Knee Fix</em><br>for the Over-45s</h1>
-  <p>Ease everyday knee pain — no surgery, no clinic, no daily pills. Medical-grade compression that actually stays put.</p>
+  <p class="lede">Ease everyday knee pain — no surgery, no clinic, no daily pills. Medical-grade compression that actually stays put.</p>
   <a class="cta" href="#">Buy 1 Get 1 Free — 50% Off<small>Ships free · 60-day guarantee</small></a>
+  <div class="rat"><b>★★★★★</b> 4.8 · 10,000+ knees supported</div>
  </div>
 </div>
+
 <div class="proof"><span>✔ 10,000+ knees supported</span><span>✔ 60-day guarantee</span><span>✔ Free US/UK/CA shipping</span></div>
-<div class="mech">
+
+<div class="sec"><div class="wrap">
+ <h2>How Kneviva works</h2>
+ <p class="sub">Three minutes to put on. All-day relief.</p>
+ <div class="steps">
+  <div class="step"><div class="n">1</div><b>Slide it on</b><p>Breathable graduated sleeve — wear it under trousers, all day.</p></div>
+  <div class="step"><div class="n">2</div><b>Feel the support</b><p>Medical-grade compression stabilises the joint and boosts blood flow.</p></div>
+  <div class="step"><div class="n">3</div><b>Move without wincing</b><p>Stairs, walks, gardening — the ache eases as you keep active.</p></div>
+ </div>
+</div></div>
+
+<div class="sec" style="background:#eae4d8"><div class="wrap">
  <h2>Support that works with your knee, not against it</h2>
- <p>Graduated medical-grade compression improves blood flow and stabilises the joint — the same principle clinics use for arthritis, now in a sleeve you can wear all day.</p>
-</div>
-<div class="ba"><div>BEFORE — swollen, stiff</div><div class="after">AFTER 2 weeks — comfortable</div></div>
-<div class="rev">
+ <p class="sub">The same principle clinics use for arthritis — graduated, medical-grade compression — now in a sleeve you can wear all day.</p>
+ <div class="ba"><div>BEFORE — swollen, stiff</div><div class="after">AFTER 2 weeks — comfortable</div></div>
+</div></div>
+
+<div class="sec revs"><div class="wrap">
  <div class="stars">★★★★★</div>
- <div class="q">"I'm 61 and my knees ache on the stairs. First week and I can already walk the dog without wincing." — Margaret P.</div>
- <div class="q">"Stays in place all day, doesn't roll down like the cheap ones. Bought a second for my husband." — Dave R.</div>
+ <h2 style="margin-bottom:22px">10,000+ knees, real reviews</h2>
+ <div class="rgrid">
+  <div class="q">"I'm 61 and my knees ache on the stairs. First week and I can already walk the dog without wincing."<span class="who">— Margaret P. ✔ Verified</span></div>
+  <div class="q">"Stays in place all day, doesn't roll down like the cheap ones. Bought a second for my husband."<span class="who">— Dave R. ✔ Verified</span></div>
+  <div class="q">"Gardening was becoming impossible. Now I'm back on my knees in the flower beds."<span class="who">— Susan T. ✔ Verified</span></div>
+ </div>
+</div></div>
+
+<div class="offer">
+ <h2>Buy 1, Get 1 Free — one for each knee</h2>
+ <p>This week only: free shipping and the free "7-Day Knee Reset" guide with every order.</p>
+ <a class="cta" href="#">Claim My BOGO Offer — 50% Off</a>
 </div>
-<div class="faq"><b>Does it help arthritis?</b> Compression is clinically used for arthritis and joint stiffness — this is graduated, medical-grade support, not a flimsy sleeve.</div>
+
+<div class="guar"><span>🔒 <b>60-day money-back guarantee</b> — love it or your money back</span><span>🚚 <b>Free shipping</b></span><span>💳 Secure checkout</span></div>
+
+<div class="sec"><div class="wrap">
+ <h2 style="margin-bottom:22px">Questions, answered</h2>
+ <div class="faq">
+  <div class="item"><b>Does it help arthritis?</b><p>Compression is clinically used for arthritis and joint stiffness. Kneviva is graduated, medical-grade support — not a flimsy one-size sleeve.</p></div>
+  <div class="item"><b>Will it slide down?</b><p>No. The silicone grip band keeps it in place through walking, stairs and gardening.</p></div>
+  <div class="item"><b>What if it doesn't work for me?</b><p>You're covered by a 60-day money-back guarantee. Wear it, test it, and if it's not for you we refund you.</p></div>
+ </div>
+</div></div>
+
+<footer>
+ <div class="fl">Kneviva</div>
+ Knee support for everyday life, over 45.<br>
+ <a href="#">Shop</a> · <a href="#">Reviews</a> · <a href="#">Guarantee</a> · <a href="#">Contact</a><br>
+ <span style="font-size:11.5px;color:#7a807a">© 2026 Kneviva · 60-day guarantee · Free shipping</span>
+</footer>
 </body></html>
